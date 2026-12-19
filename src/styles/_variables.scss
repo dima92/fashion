@@ -1,0 +1,25 @@
+@use "helpers/functions" as *;
+
+// Сетка
+$container-width: 1170;
+$container-padding-x: 15;
+
+// Анимации
+$transition-duration: 0.3s;
+$transition-base: all $transition-duration ease-in-out;
+
+// Шрифты
+$font-family: "PT Serif", sans-serif;
+$second-family: "PT Sans", sans-serif;
+$third-family: "HKGrotesk", sans-serif;
+
+// ==========================================================================
+// ЦВЕТОВАЯ ПАЛИТРА (UI-KIT) — ПРОЕКТ FASHION
+// ==========================================================================
+
+$white-color: #fff;
+$black-color: #000;
+$grey-color: #666;
+$text-color: #171717;
+$accent-color: #c9a96e;
+$border-color: #e5e5e5;

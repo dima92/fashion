@@ -1,0 +1,82 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.footer {
+  padding-top: to-rem(100);
+  padding-bottom: to-rem(30);
+
+  &__container {
+    @include flex(column, null, center);
+  }
+
+  &__logo {
+    font-weight: 700;
+    font-size: to-rem(25);
+    letter-spacing: 0.1em;
+    margin-bottom: to-rem(60);
+  }
+
+  &__nav {
+    margin-bottom: to-rem(30);
+  }
+
+  &__menu {
+    @include flex(row, center, center, to-rem(35), wrap);
+    list-style: none;
+    padding: 0;
+
+    @include respond-to("mobile") {
+      gap: to-rem(20);
+    }
+  }
+
+  &__menu-link {
+    font-family: $second-family;
+    font-size: to-rem(14);
+    color: $grey-color;
+
+    @include hover {
+      color: $accent-color;
+    }
+  }
+
+  &__socials {
+    @include flex(row, center, center, to-rem(20), wrap);
+    list-style: none;
+    padding: 0;
+    margin-bottom: to-rem(40);
+  }
+
+  &__socials-link {
+    @include flex(row, center, center);
+    width: to-rem(34);
+    height: to-rem(34);
+    border: 1px solid $border-color;
+    border-radius: 50%;
+    color: $grey-color;
+
+    svg {
+      width: to-rem(34);
+      height: to-rem(34);
+    }
+
+    @include hover {
+      background-color: $accent-color;
+      border-color: $accent-color;
+      color: $white-color;
+    }
+  }
+
+  &__bottom {
+    width: 100%;
+    padding-top: to-rem(30);
+    border-top: 1px solid $border-color;
+    text-align: center;
+  }
+
+  &__copy {
+    font-family: $second-family;
+    font-size: to-rem(14);
+    color: $grey-color;
+  }
+}
